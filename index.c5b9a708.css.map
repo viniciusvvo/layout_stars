@@ -1,0 +1,1 @@
+{"mappings":"ACCA","sources":["index.c5b9a708.css","src/main.css"],"sourcesContent":["body {\n  box-sizing: border-box;\n  margin: 0;\n  padding: 0 22px 22px;\n}\n/*# sourceMappingURL=index.c5b9a708.css.map */\n","/* add styles here */\nbody {\n  margin: 0;\n  padding: 0 22px 22px;\n  box-sizing: border-box;\n}\n"],"names":[],"version":3,"file":"index.c5b9a708.css.map"}
